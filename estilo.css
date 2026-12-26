@@ -1,5 +1,5 @@
 /* =========================================================
-   Boda Yajaira & David — diseño verde oliva (toile + papel)
+   Boda Juan & Yerianny — diseño verde oliva (toile + papel)
    ========================================================= */
 :root {
     --oliva: #5C6A3A;
@@ -466,3 +466,6 @@ p { margin: 0; }
 .ip-num { padding: 0 .8rem; min-width: 0; }
 .ip-num span:empty::before { content: '—'; }
 .ip-nombres { font-family: var(--names); font-size: 1.9rem; line-height: 1.1; margin: .1rem 0 .4rem; color: #2E2E2A; }
+
+#iv-confirmar { --iv-acento: #5F6D45; --iv-suave: #5b5b54; --iv-borde: rgba(46,46,42,.3); --iv-fondo: #FBFAF6; --iv-radio: 6px; --iv-titulo: var(--caps); margin-top: .5rem; font-family: var(--serif); color: var(--negro); }
+#iv-confirmar .iv-btn { font-family: var(--caps); letter-spacing: .06em; }
